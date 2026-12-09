@@ -1,0 +1,33 @@
+name: agio_equalizer3d
+label: agio 3DEqualizer
+version: 0.0.1
+description: |
+  agio 3DEqualizer package
+icon: "equalizer3d/icons/3de.png"
+
+tags:
+
+urls:
+  source_url: "https://github.com/agio-band/agio-equalizer3d.git"
+  home_page: ""
+  documentation: ""
+  bug_tracker: ""
+
+required_packages: []
+
+plugins:
+  - label: 3DEqualizer
+    implementations:
+      - module: plugins/apps/equalizer3d_application.py
+        label: Maya
+
+#settings:
+#  local:
+#    layout: package_settings/local_layout.yml
+#    model: package_settings.local_settings.PluginLocalSettings
+#  workspace:
+#    layout: package_settings/workspace_layout.yml
+#    model: package_settings.workspace_settings.PluginWorkspaceSettings
+
+#callbacks:
+#  - callbacks/my_callbacks.py
